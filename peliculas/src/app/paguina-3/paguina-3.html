@@ -1,0 +1,24 @@
+<div class="container">
+  <div class="header-buttons">
+    <button [routerLink]="['/pagina-1']" class="home-button">← Inicio</button>
+    <button (click)="clearWatchLater()" class="clear-button" *ngIf="watchLaterMovies.length > 0">Limpiar Historial</button>
+  </div>
+
+  <div class="content">
+    <h1 class="page-title">Historial - Ver Más Tarde</h1>
+
+    <ul class="watchlist-grid" *ngIf="watchLaterMovies.length > 0">
+      <li class="watchlist-item" *ngFor="let movie of watchLaterMovies">
+        <img [src]="movie.image" [alt]="movie.name" class="small-image">
+        <div class="item-info">
+          <span class="item-name">{{ movie.name }}</span>
+          <p class="item-category">{{ movie.category }}</p>
+        </div>
+      </li>
+    </ul>
+
+    <div class="empty-state" *ngIf="watchLaterMovies.length === 0">
+      <p>No tienes películas en tu lista de "Ver Más Tarde"</p>
+    </div>
+  </div>
+</div>

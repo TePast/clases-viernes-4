@@ -1,0 +1,16 @@
+<div class="container" *ngIf="movie">
+  <button [routerLink]="['/pagina-1']" class="back-button">← Volver</button>
+  
+  <div class="movie-details">
+    <div class="movie-poster">
+      <img [src]="movie.image" [alt]="movie.name" class="movie-image">
+    </div>
+    
+    <div class="movie-info">
+      <h1 class="movie-title">{{ movie.name }}</h1>
+      <p class="movie-category">{{ movie.category }}</p>
+      <p class="movie-description">{{ movie.description }}</p>
+      <button (click)="addToWatchLater()" class="add-button">+ Ver Más Tarde</button>
+    </div>
+  </div>
+</div>

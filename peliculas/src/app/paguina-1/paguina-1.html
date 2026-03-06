@@ -1,0 +1,41 @@
+<div class="container">
+  <button [routerLink]="['/pagina-3']" class="top-button">Ver Más Tarde</button>
+
+  <div class="content">
+    <h2 class="section-title">Terror</h2>
+    <div class="grid-container">
+      <div class="movie-card" *ngFor="let movie of terrorMovies" [routerLink]="['/pagina-2', movie.id]">
+        <div class="card-image">
+          <img [src]="movie.image" [alt]="movie.name">
+        </div>
+        <div class="card-content">
+          <p class="movie-name">{{ movie.name }}</p>
+        </div>
+      </div>
+    </div>
+
+    <h2 class="section-title">Comedia</h2>
+    <div class="grid-container">
+      <div class="movie-card" *ngFor="let movie of comediaMovies" [routerLink]="['/pagina-2', movie.id]">
+        <div class="card-image">
+          <img [src]="movie.image" [alt]="movie.name">
+        </div>
+        <div class="card-content">
+          <p class="movie-name">{{ movie.name }}</p>
+        </div>
+      </div>
+    </div>
+
+    <h2 class="section-title">Aventura</h2>
+    <div class="grid-container">
+      <div class="movie-card" *ngFor="let movie of aventuraMovies" [routerLink]="['/pagina-2', movie.id]">
+        <div class="card-image">
+          <img [src]="movie.image" [alt]="movie.name">
+        </div>
+        <div class="card-content">
+          <p class="movie-name">{{ movie.name }}</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
